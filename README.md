@@ -1,6 +1,4 @@
-# aware
-
-# AWARE: Environmental Sound Classification and Haptic Translation
+# AWARE OW
 
 ## About AWARE
 
